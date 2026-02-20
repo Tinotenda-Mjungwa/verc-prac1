@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fce7f3, #e0e7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card container */
+.todo-container {
+    background: white;
+    padding: 25px;
+    width: 340px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #6d28d9;
+    margin-bottom: 20px;
+}
+
+/* Input section */
+input {
+    width: 70%;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #a78bfa;
+}
+
+/* Add button */
+button {
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: none;
+    background: #a78bfa;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(167, 139, 250, 0.4);
+}
+
+/* Task list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* Task item */
+li {
+    background: #f9f5ff;
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+li:hover {
+    background: #ede9fe;
+    transform: scale(1.02);
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* Delete button */
+li button {
+    background: #fca5a5;
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+li button:hover {
+    background: #f87171;
+}
+
